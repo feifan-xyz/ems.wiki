@@ -2,9 +2,9 @@
 
 运行环境：linux mysql php5.3以上
 
-在线演示：http://ems.feifan.xyz/
-
 问题反馈：coderui@qq.com
+
+在线演示：http://ems.feifan.xyz/
 
 系统介绍：
 * 非凡管理系统(EMS)，属于框架类模板，具备了初期的简易主框架和页面模板，便于在此基础上进行敏捷开发。 其前端借鉴PHPCMS样式，后台框架会提供2个版本，分别是PHP(CodeIgniter)版和Python(Flask)版。
